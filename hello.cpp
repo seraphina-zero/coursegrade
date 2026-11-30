@@ -2,7 +2,7 @@
 
 int main(void)
 {
-    std::printf("hello");
+    std::print("hello");
 
     return 1;
 }
